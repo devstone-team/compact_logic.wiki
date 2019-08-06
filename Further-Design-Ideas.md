@@ -26,3 +26,6 @@ Maybe devstone can also be used up walls and vertically as well as on ceilings l
 **Usage:** To easily and cheaply convert redstone to devstone.  
 **Description:**  
 If we make devstone dust (see above: Devstone Dust) somewhat hard to make, then we should make this block be able to make it cheaper. This would encourage people to build this block and use it as a machine to make more redstone instead of having a large difficulty curve with devstone dust materials.  
+
+### In-Block Documentation
+What if we had documentation for the programming language built into the programming blocks themselves. This could be context aware, show images, ... and would help with understanding of the language while in the game. 
