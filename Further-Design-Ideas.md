@@ -13,9 +13,10 @@
  - **Recipe:** Perhaps some way of transforming redstone into devstone dust. Perhaps it is expensive at first, but a machine can be made to easily and cheaply convert redstone dust into devstone dust. (see below: Dust Enrichment)  
  - **Usage:** Used in other recipe's for this mod. Also can be used as redstone wire with no drop in current (like an insulated wire).  
  - **Description:** A replacement for redstone with some enhancements. Devstone dust will transfer redstone current with no falloff. That is that a single devstone line can be hundreds of blocks long and will still transfer their current at the end. Devstone dust automatically converts between redstone's existing 0-15 power scale. However, devstone dust can support up to 256 (maybe too high? unsigned char size = 256). There are two ways we can transfer between redstone:  
- 1. redstone 0-15 = devstone 0-15. Devstone > 15 -> redstone 15.  
- 2. redstone 0 = devstone 0. redstone 1 = devstone ((max/16) * 1) (ie: ((256/16)*1) = 16). ...  (scaled devstone = redstone)  
-Maybe devstone can also be used up walls and vertically as well as on ceilings like a proper cable. Or maybe devstone + slime drop = sticky devstone. Then the sticky devstone can go on walls and stuff.  
+     1. redstone 0-15 = devstone 0-15. Devstone > 15 -> redstone 15.  
+     2. redstone 0 = devstone 0. redstone 1 = devstone ((max/16) * 1) (ie: ((256/16)*1) = 16). ...  (scaled devstone = redstone)  
+
+     Maybe devstone can also be used up walls and vertically as well as on ceilings like a proper cable. Or maybe devstone + slime drop = sticky devstone. Then the sticky devstone can go on walls and stuff.  
 
 ### Dust Enrichment
  - **Item Name:** ____  
